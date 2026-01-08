@@ -1,0 +1,499 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f5;
+    font-family: "Fira Sans", sans-serif;
+}
+
+/* shared style */
+.container {
+    max-width: 1600px;
+    margin: 31px auto;
+    padding: 0 160px;
+}
+
+.vision-card {
+    padding: 32px;
+    border-radius: 16px;
+}
+
+.vision-btn {
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    color: white;
+    border: none;
+    margin-top: 24px;
+}
+
+.btn {
+    padding: 13px 26px;
+    border-radius: 8px;
+    border: none;
+    background-color: #006A50;
+
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+/* main style */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 31px;
+}
+
+nav h2 {
+    color: #0E0E0E;
+    font-size: 32px;
+}
+
+nav .signIn-btn {
+    padding: 15px 30px;
+    border: 1px solid #006A50;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #006A50;
+}
+
+#banner {
+    margin-top: 20px;
+}
+
+#banner .banner-container {
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    gap: 64px;
+
+    background:#C6E4D6;
+    border-radius: 24px;
+    padding: 80px 60px;
+}
+
+#banner .banner-content {
+    max-width: 622px;
+}
+
+.banner-text {
+    text-align: left;
+}
+.banner-content .banner-text h4{
+    font-size: 24px;
+    font-weight: 500;
+    color: rgba(14, 14, 14, 0.5);
+    margin-bottom: 16px;
+}
+
+.banner-content .banner-text p {
+    font-size: 56px;
+    font-weight: bold;
+    color: #0E0E0E;
+    line-height: 1.2;
+}
+
+.banner-content .banner-btn {
+    padding: 17px 34px;
+    background-color: #006A50;
+    border: 1px solid #006A50;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-top: 24px;
+}
+
+#banner .banner-img img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+#pillars {
+    margin: 80px auto;
+}
+
+.pillar-content h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin-bottom: 32px;
+}
+
+.pillar-container {
+    display: flex;
+    gap: 24px;
+    /* flex-wrap: wrap; */
+}
+
+.pillar-card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 24px;
+    
+}
+
+.pillar-card img,
+.vision-card img {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 24px;
+}
+
+.pillar-card h3,
+.vision-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: rgba(14, 14, 14, 0.8);
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.pillar-card p,
+.vision-card p {
+    font-size: 16px;
+    line-height: 24px;
+    color: rgba(14, 14, 14, 0.7);
+    text-align: left;
+}
+
+#vision {
+    margin: 80px auto;
+}
+
+.vision-text h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin-bottom: 24px;
+}
+
+.vision-text p,
+.recent-news-header p, 
+.recent-news-card-content p, 
+.donate-content p, 
+.newsletter-title {
+    font-size: 16px;
+    color: rgba(14, 14, 14, 0.7);
+    line-height: 24px;
+    margin-bottom: 32px;
+}
+
+.vision-card-container {
+    display: flex;
+    gap: 24px;
+}
+
+
+.digital-transform {
+    background-color: #D5E1F5;
+}
+.green-energy {
+    background-color: #C6E4D6;
+}
+.modern-infras {
+    background-color: #F7EBCF;
+}
+
+.blue-btn {
+    background-color: #5490F5;
+}
+.green-btn {
+    background-color: #09A15C;
+}
+.yellow-btn {
+    background-color: #FFC239;
+}
+
+.vision-quote {
+    margin-top: 20px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 48px 24px;
+    text-align: left;
+    position: relative;
+}
+
+.quote-icon {
+    font-size: 5em;
+    color: #B7B7B7;
+    position: absolute;
+    left: 0.6rem;
+    top: 0.6rem;
+    opacity: 0.6;
+    /* z-index: 0; */
+}
+
+.vision-quote p {
+    font-size: 16px;
+    color: rgba(14, 14, 14, 0.8);
+    line-height: 24px;
+    margin-bottom: 12px;
+}
+
+.vision-quote h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: rgba(14, 14, 14, 0.8);
+    line-height: 24px;
+}
+.vision-quote .chief-title {
+    font-size: 16px;
+    color: rgba(14, 14, 14, 0.6);
+    line-height: 24px;
+}
+
+#opinion {
+    margin: 0 auto;
+}
+
+.opinion-content h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin-bottom: 24px;
+}
+
+.questions-table-container {
+    padding: 32px 32px;
+    border-radius: 16px;
+    background-color: #FFFFFF;
+}
+
+.opinion-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.opinion-table th {
+    background-color: #C6E4D6;
+    padding: 24px 24px;
+    text-align: left;
+    font-size: 20px;
+    color: #0E0E0E;
+    font-weight: 600;
+}
+
+.opinion-table td {
+    border: 1px solid #B7B7B7;
+    padding: 36px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #0E0E0E;
+}
+
+.opinion-table select {
+    padding: 10px 14px;
+    border-radius: 4px;
+    background-color: #C6E4D6;
+    font-size: 16px;
+    font-weight: 500;
+    color: #0E0E0E;
+}
+
+#recent-news {
+    margin: 80px auto;
+}
+
+.recent-news-header h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin-bottom: 24px;
+}
+
+
+.recent-news-card {
+    display: flex;
+    gap: 32px;
+    margin-bottom: 24px;
+    background-color: #FFFFFF;
+    border-radius: 24px;
+    padding: 48px 48px;
+    align-items: center;
+}
+
+.recent-news-card:nth-child(2) {
+    flex-direction: row-reverse;
+}
+
+.recent-news-card .satelite {
+    border-radius: 24px;
+}
+
+.recent-news-card-content h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: rgba(14, 14, 14, 0.8);
+    margin-bottom: 12px;
+}
+
+.recent-news-card-content .al-jazeera {
+    margin-bottom: 12px;
+}
+
+.date-time {
+    font-size: 16px;
+    color: rgba(14, 14, 14, 0.7);
+    line-height: 24px;
+    margin-bottom: 12px;
+}
+
+.date-time .date {
+    margin-right: 12px;
+}
+
+#donate {
+    margin: 0 auto;
+}
+
+.donate-content h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #0E0E0E;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.donate-content p {
+    text-align: center;
+    padding: 0 88px;
+}
+
+.donate-amount-container {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 32px;
+    justify-content: center;
+}
+
+.amount-box {
+    background-color: #FFFFFF;
+    padding: 40px 40px;
+    border-radius: 16px;
+    font-size: 40px;
+    font-weight: 700;
+    color: rgba(14, 14, 14, 0.8);
+}
+
+.green-box {
+    background-color: #C6E4D6;
+}
+
+.other-amount {
+    display: block;
+    width: 1032px;
+    height: 64px;
+    padding: 20px 40px;
+    background-color: #FFFFFF;
+    border: none;
+    margin: 0 auto;
+    margin-bottom: 32px;
+}
+
+.other-amount::placeholder {
+    font-size: 20px;
+    color: rgba(14, 14, 14, 0.3);
+    text-align: center;
+}
+
+.donate-btn {
+    display: block;
+    margin: 0 auto;
+}
+
+#subscribe {
+    margin: 80px auto;
+}
+
+.subscribe-content {
+    background-color: #C6E4D6;
+    padding: 80px 100px;
+    border-radius: 24px;
+    text-align: center;
+}
+.subscribe-content h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin-bottom: 16px;
+}
+
+.newsletter-title {
+    text-align: center;
+}
+
+.input-email::placeholder {
+    font-size: 16px;
+    color: rgba(14, 14, 14, 0.3);
+    text-align: center;
+}
+
+.subscribe-wrapper {
+    display: flex;
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.subscribe-wrapper input {
+  flex: 1;
+  border: none;
+  padding: 12px;
+}
+
+.subscribe-wrapper button {
+    padding: 13px 26px;
+    border: none;
+    background-color: #006A50;
+
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+.no-spam {
+    font-size: 16px;
+    color: rgba(14, 14, 14, 0.7);
+}
+
+.footer-container {
+    background-color: #FFFFFF;
+    width: 100%;
+    padding: 50px 160px;
+    text-align: center;
+}
+
+.footer-container h2 {
+    font-size: 32px;
+    font: 700;
+    color: #0E0E0E;
+    margin-bottom: 32px;
+}
+
+.footer-container hr {
+    width: 1122px;
+    margin: 0 auto;
+    margin-bottom: 32px;
+}
+
+.socials {
+    margin: 0 auto;
+}
+
+.socials img {
+    padding: 23px;
+    cursor: pointer;
+}
